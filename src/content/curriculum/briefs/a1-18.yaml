@@ -1,0 +1,84 @@
+# Brief for lesson a1-18. What the lesson must teach, and must not teach yet.
+# Read with docs/LESSON_GUIDE.md.
+
+canDo: Make a doctor's appointment, say what hurts, understand advice, and pass it on.
+
+scene:
+  place: A family doctor's practice in Hanover, then a pharmacy
+  situation: >
+    A newcomer phones her family doctor's practice (Sie) for an appointment, sees the
+    doctor (head, throat, a temperature), gets advice and a sick note, and picks up
+    medicine at the pharmacy. Then her flatmate (du) asks what the doctor said, and she
+    passes the advice on.
+  characters:
+    - { name: Sofia, who: "from Lisbon, works in Hanover, early thirties", register: du }
+    - { name: Frau Becker, who: "receptionist at the practice, forties", register: Sie }
+    - { name: Dr. Yilmaz, who: "family doctor, fifties", register: Sie }
+    - { name: Nils, who: "Sofia's flatmate, late twenties", register: du }
+
+coreInsight: >
+  Mir tut der Kopf weh: "to me the head does pain". Pain works like lesson 17's
+  feelings: it happens to you, in the dative, and the body part is the subject (Mir
+  tut der Hals weh; plural: Mir tun die Füße weh). Second point: two new modals, which
+  finish lesson 12's family. sollen passes on what someone else says you should do (Der
+  Arzt sagt, ich soll viel trinken: "I'm supposed to"); dürfen is "may, be allowed"
+  (Sie dürfen drei Tage keinen Sport machen), and dürfen nicht is the "mustn't" that
+  lesson 12 promised. Both have no -t for ich and er (ich soll, er darf), like all the
+  modals. The doctor's advice comes in lesson 13's Sie commands (Trinken Sie viel
+  Wasser!).
+
+notYet:
+  - mögen as a modal (A2); ich mag as a chunk only
+  - the past (Perfekt; lesson 19)
+  - du commands (lesson 23); Nils's advice is a statement or a question
+  - reflexive verbs (sich hinlegen, sich ausruhen)
+  - weil and dass (Der Arzt sagt, dass …); say "Der Arzt sagt, ich soll …"
+  - comparison
+
+introducesGrammar:
+  - weh-tun
+  - modal-sollen-duerfen
+
+chunks:
+  - { de: "Ich brauche einen Termin.", literal: "I need an appointment.", means: "I need an appointment." }
+  - { de: "Was fehlt Ihnen?", literal: "What is-missing to-you?", means: "What's the matter?" }
+  - { de: "Ich habe Fieber.", literal: "I have fever.", means: "I have a temperature." }
+  - { de: "Ich bin krankgeschrieben.", literal: "I am sick-written.", means: "I have a sick note (I'm signed off work)." }
+
+newWordBudget: 26
+
+soundSpotlight: >
+  pf: say both letters, quickly, as one: Kopf, Apfel (lesson 8), Pfand. English has the
+  same pair only across words ("cup full"); in German it starts and ends words.
+
+cultureNote: >
+  In Germany you usually see your family doctor (Hausarzt) first, who refers you to a
+  specialist if needed. Bring your health insurance card (Versichertenkarte). If you're
+  ill, a doctor's sick note (Krankschreibung) goes to your employer, usually from the
+  fourth day of illness, sometimes from the first. Medicine comes from an Apotheke, not
+  a Drogerie (dm, Rossmann), which sells toiletries and some remedies. In an emergency
+  call 112; for an urgent doctor when practices are closed, 116 117.
+
+traps:
+  - '"Mir tut der Kopf weh": the body part is the subject, so plural parts take tun: "Mir tun die Füße weh".'
+  - 'sollen passes on advice; it is not "shall" as a future: "Ich soll viel trinken" = "I''m supposed to drink a lot".'
+  - '"Du darfst nicht" = you mustn''t; "Du musst nicht" = you don''t have to (lesson 12).'
+  - 'Apotheke (pharmacy) is not a Drogerie (a toiletries shop).'
+  - 'Arzt is der, Ärztin is die; plural Ärzte. Address a doctor as Herr Doktor or Frau Doktor plus surname, or just Sie.'
+
+selfCheckIdeas:
+  - say your head, throat and feet hurt
+  - book an appointment on the phone
+  - "pass on: the doctor says I should drink a lot and stay at home"
+  - darf nicht or muss nicht
+  - Apotheke or Drogerie for cough medicine
+  - which number to call at night for a doctor
+
+yourTurn:
+  prompt: >
+    You're at the doctor's. Say what hurts and since when (today, since yesterday as a
+    chunk), then tell your flatmate what the doctor said you should and mustn't do.
+  modelNotes: >
+    Mir tut der Hals weh, und ich habe Fieber. … Der Arzt sagt, ich soll viel Tee
+    trinken. Ich darf drei Tage nicht arbeiten. Checklist: mir + tut/tun weh; soll and
+    darf with no -t; the other verb at the end.

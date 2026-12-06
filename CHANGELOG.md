@@ -12,6 +12,17 @@ Write each entry for the reader of the course, not for the person who built it.
 
 ## Unreleased
 
+### Added: lessons 13 and 14, completing A1.1
+- **Lesson 13, Which way?** Find the Town Musicians in Bremen. Ask any yes-or-no
+  question by putting the verb first, as English did before "do" took over, and
+  understand polite directions: *Gehen Sie geradeaus*. Six phrases from earlier lessons
+  turn out to be this one rule.
+- **Lesson 14, Checkpoint: a Saturday in Leipzig.** Your first story told in German, not
+  just spoken in it: a bakery, a market, Bach's choir and a plan for Sunday. Then the
+  five rules that carried all of A1.1, and a list of everything you can now do.
+- **The map:** yes-or-no questions, *es gibt* and the polite command light up.
+- Your dictionary now has 308 words.
+
 ### Added: lessons 11 and 12
 - **Lesson 11, Does it fit?** Shop for a winter jacket in Basel, in francs, and say "I'll
   take it" for any thing: *ihn*, *sie*, *es*. The *-n* of *den* comes back in *ihn*.

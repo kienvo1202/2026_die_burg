@@ -1,0 +1,85 @@
+# Brief for lesson a1-15. What the lesson must teach, and must not teach yet.
+# Read with docs/LESSON_GUIDE.md.
+
+canDo: Describe your day from getting up to going to bed, and say how often you do things.
+
+scene:
+  place: A bakery in Nuremberg, and a student flat across town
+  situation: >
+    A student making a podcast about people's days interviews a baker (Sie) at the end
+    of his night shift: he gets up at two, starts at three, sells until noon, and has
+    his Feierabend when others have lunch. Then the student describes her own day to the
+    baker's daughter (du), which starts at nine and ends very late.
+  characters:
+    - { name: Herr Schuster, who: "baker, fifties, has run the bakery for 25 years", register: Sie }
+    - { name: Amara, who: "student from Lagos, makes a podcast, early twenties", register: du }
+    - { name: Lina, who: "Herr Schuster's daughter, Amara's flatmate", register: du }
+
+coreInsight: >
+  German has phrasal verbs, just like English get up, ring up, put away. The difference
+  is where the little word goes: English keeps it next to the verb (I get up at seven),
+  German sends it to the very end (Ich stehe um sieben auf). It's the same frame as
+  lesson 12's modals: the verb second, the other part last. In the dictionary the
+  little word sits in front, as one word (aufstehen, anfangen, einkaufen, anrufen);
+  in a sentence it breaks off. With a modal it comes back together at the end (Ich
+  muss um zwei aufstehen). Second point: how often, with immer, oft, manchmal, nie,
+  placed after the verb (Ich stehe nie früh auf).
+
+notYet:
+  - the past (Perfekt; lesson 19), so the day is told in the present
+  - inseparable prefixes (be-, ver-) as a rule; besuchen or verstehen only as plain verbs
+  - reflexive verbs (sich waschen, sich anziehen); describe the day without them
+  - zu + infinitive (Ich habe keine Zeit zu …)
+  - the dative (lesson 16), except known chunks
+  - subordinate clauses (wenn, weil)
+
+introducesGrammar:
+  - separable-verbs
+  - frequency-adverbs
+
+chunks:
+  - { de: "Feierabend!", literal: "Celebration-evening!", means: "Time to go home! (the end of the working day)" }
+  - { de: "Wie bitte? So früh?", literal: "How please? So early?", means: "Sorry? That early?" }
+  - { de: "Und wann gehst du ins Bett?", literal: "And when go you into-the bed?", means: "And when do you go to bed?" }
+  - { de: "Gute Arbeit!", literal: "Good work!", means: "Well done!" }
+
+newWordBudget: 26
+
+soundSpotlight: >
+  The little word carries the stress: AUFstehen, ANrufen, EINkaufen, FERNsehen. So
+  does it when it breaks off: Ich stehe um sieben AUF. That stress is how you hear that
+  the sentence isn't over until the little word comes.
+
+cultureNote: >
+  Bakers start in the small hours, often around two or three, so that rolls are fresh
+  when bakeries open at six or seven. Feierabend, the end of the working day, is close
+  to sacred: work emails after Feierabend are frowned on, and many people leave
+  punctually. Quiet hours (Ruhezeiten) in flats usually run from 10 pm to 6 or 7 am and
+  often at lunchtime, and Sundays are a day of rest (Sonntagsruhe): no drilling, no
+  loud music, and in many places no laundry hung out on the balcony.
+
+traps:
+  - 'The little word goes to the very end: "Ich stehe um sieben auf", not "Ich aufstehe" or "Ich stehe auf um sieben".'
+  - 'With a modal the verb comes back together at the end: "Ich muss früh aufstehen".'
+  - 'nie means never: "Ich stehe nie früh auf". Not "nicht nie".'
+  - 'fernsehen (to watch TV) breaks off too: "Ich sehe am Abend fern."'
+  - 'In the dictionary, aufstehen is one word; look up the verb with its little word put back in front.'
+
+selfCheckIdeas:
+  - put aufstehen, einkaufen and anrufen into sentences with a time
+  - the same sentence with müssen
+  - which English phrasal verb matches each
+  - immer, oft, manchmal or nie for your own habits
+  - find the verb in "Ich kaufe am Samstag immer auf dem Markt ein" (recognition only)
+  - when does a baker get up, and why
+
+yourTurn:
+  prompt: >
+    A friend asks about your typical weekday. Describe it from getting up to going to
+    bed in six sentences, with at least three separable verbs and two words for how
+    often.
+  modelNotes: >
+    Ich stehe um sieben auf. Um acht fange ich an. Am Mittag kaufe ich oft ein. Am Abend
+    rufe ich manchmal meine Mutter an. Ich sehe nie fern. Um elf gehe ich ins Bett.
+    Checklist: the little word at the very end; verb second after a time; how-often
+    words after the verb.

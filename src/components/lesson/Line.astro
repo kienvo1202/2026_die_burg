@@ -1,17 +1,18 @@
 ---
 // One line of a Dialogue: who speaks, the German, a listen button, the English.
+// Leave out `who` for narration (a checkpoint story): the line then spans the width.
 import Listen from "./Listen.astro";
 
 interface Props {
-  who: string;
+  who?: string;
   de: string;
   en: string;
 }
 const { who, de, en } = Astro.props;
 ---
 
-<li class="line">
-  <span class="who">{who}</span>
+<li class:list={["line", { narration: !who }]}>
+  {who && <span class="who">{who}</span>}
   <span class="text">
     <span class="line-de"><span lang="de">{de}</span><Listen text={de} /></span>
     <span class="line-en">{en}</span>
@@ -24,6 +25,10 @@ const { who, de, en } = Astro.props;
     grid-template-columns: minmax(4.5rem, 7.5rem) 1fr;
     gap: var(--space-3);
     padding: var(--space-2) 0;
+  }
+
+  .line.narration {
+    grid-template-columns: 1fr;
   }
 
   .line + .line {

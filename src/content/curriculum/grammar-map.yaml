@@ -53,7 +53,7 @@
         - { id: welcher-was-fuer, title: "welcher and was für ein", level: A2, summary: "Which one of these (welcher), and what kind of (was für ein).", tags: [] }
     - title: Yes or no
       points:
-        - { id: yes-no-questions, title: Verb first, level: A1, summary: "Put the verb first to ask a yes-or-no question: Kommst du?", tags: [] }
+        - { id: yes-no-questions, title: Verb first, level: A1, summary: "Put the verb first to ask a yes-or-no question: Kommst du?", tags: [yes-no-questions] }
         - { id: tag-questions, title: "…, oder?", level: A1, summary: "Turn a statement into a question by adding oder? or nicht? at the end: Du bist Diego, oder?", tags: [] }
         - { id: doch, title: "ja, nein, doch", level: A1, summary: "doch is the yes that contradicts a negative: Kommst du nicht? Doch!", tags: [] }
 
@@ -126,7 +126,7 @@
         - { id: futur-2, title: Futur II, level: C1, summary: "'will have done', mostly a guess about the past: Er wird es vergessen haben.", tags: [] }
     - title: Commands
       points:
-        - { id: imperative, title: Commands and requests, level: A1, summary: "Komm! Kommt! Kommen Sie! Softened with bitte and mal.", tags: [] }
+        - { id: imperative, title: Commands and requests, level: A1, summary: "Komm! Kommt! Kommen Sie! Softened with bitte and mal.", tags: [imperative-sie] }
     - title: Reflexive verbs
       points:
         - { id: reflexive, title: Reflexive verbs, level: A2, summary: "Verbs that come with a self: sich freuen, sich setzen. Ich freue mich.", tags: [] }
@@ -219,7 +219,7 @@
     - title: Other pronouns
       points:
         - { id: man, title: "man", level: A2, summary: "'one', 'you', 'people': Hier spricht man Deutsch.", tags: [] }
-        - { id: es, title: "es as a placeholder", level: A1, summary: "es fills a slot no one occupies: Es regnet. Es gibt keine Milch (there is no milk).", tags: [] }
+        - { id: es, title: "es as a placeholder", level: A1, summary: "es fills a slot no one occupies: Es regnet. Es gibt keine Milch (there is no milk).", tags: [es-gibt] }
         - { id: indefinites, title: "jemand, niemand, etwas, nichts", level: A2, summary: "someone, no one, something, nothing.", tags: [] }
         - { id: demonstratives, title: "dieser, and der as a pronoun", level: B1, summary: "this one (dieser); and in speech, der, die, das stand in for he, she, it: Der ist nett.", tags: [] }
         - { id: einer-keiner, title: "einer, keiner, welche", level: A2, summary: "Stand-ins for a noun already mentioned: Hast du einen Stift? Ich habe keinen.", tags: [] }
