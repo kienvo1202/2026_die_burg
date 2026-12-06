@@ -418,3 +418,49 @@ Rubric, my scores before Kien's read (1–5):
 - **Load:** lesson 11 has 23 words, eight of them colours; lesson 12 has only 17, because
   the modals and the frame are the work.
 - **Accuracy stays at 4** until a native speaker reads them.
+
+## 2026-12-06 — Lessons 13 and 14: A1.1 is written
+
+Kien chose lessons over the reading devices. Both briefs were approved unchanged, with no
+tale after the checkpoint (it is itself a long reading). Stacked on #12, so four lesson
+PRs now wait for his read: #9, #11, #12 and this one.
+
+**Lesson 13 keeps six promises at once.** Every question chunk since lesson 2 (*Sprechen
+Sie Englisch?*, *Hast du Geschwister?*, *Gibt es …?*, *Ist hier noch frei?*, *Hast du am
+… Zeit?*, *Geht das?*) turns out to be one rule: verb first. The `explainedIn` field
+paid off again. Searching the briefs for `a1-13` listed every promise to keep.
+
+**Lesson 14 is the first German narration.** `Line` now takes an optional `who`: a line
+without a speaker is narration and spans the width. That was the whole code change; no
+new component was needed.
+
+**What the reviews caught.** As in the last round, the errors were rules stated more
+widely than German allows:
+- "*zur* before *die* words": only singular ones. The scene's own destination is plural
+  (*zu den Stadtmusikanten*).
+- "Take any statement and move the verb to the front": only if it starts with its
+  subject (*Am Samstag muss ich* → *Muss ich am Samstag …?*).
+- "kein before a noun": a noun with *der* or a possessive takes *nicht*. Now "where *ein*
+  or no article would be", in the lesson and the brief.
+- "That is how Germans give directions": verb-first commands are *one* way. Frau
+  Brinkmann's own *Dann nehmen Sie …* is the other.
+- A sound list naming *ü* for *zwölf*.
+- Two older map cards (*wo/woher*, present endings) had tables a few pixels too wide at
+  phone width. Found by measuring every table, not by looking.
+
+**A pattern worth naming.** In three rounds the reviewers have found almost no wrong
+articles or verb forms, but in every round they found rules written as "always" or
+"any". The guide's warning about this ("a claim true of the forms on the page can still
+be false of the language") is the one most worth re-reading before writing a rule.
+
+Rubric, my scores before Kien's read (1–5):
+
+| | Hook | Insight | Usability | Accuracy | Load | Recycling | Self-check |
+|---|---|---|---|---|---|---|---|
+| Lesson 13 | 4 | 5 | 5 | 4 | 4 | 5 | 5 |
+| Lesson 14 | 5 | 4 | 5 | 4 | 5 | 5 | 5 |
+
+- **Lesson 14's insight is a 4:** a recap of five rules is useful but not new, which is
+  what a checkpoint should be.
+- **Load:** lesson 13 has 24 words plus questions, *es gibt* and the polite command;
+  lesson 14 has 7 words and a 25-minute read.
