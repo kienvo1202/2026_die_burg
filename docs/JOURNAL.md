@@ -464,3 +464,15 @@ Rubric, my scores before Kien's read (1–5):
   what a checkpoint should be.
 - **Load:** lesson 13 has 24 words plus questions, *es gibt* and the polite command;
   lesson 14 has 7 words and a 25-minute read.
+
+**A1.2 briefs, 15–18, approved the same day.** Kien approved all four unchanged and chose
+*Hänsel und Gretel* after lesson 16 and *Rotkäppchen* after lesson 18. He chose to stop
+at briefs so lessons 7–14 get read before more are stacked on them. The briefs keep
+A1.1's promises:
+- **lesson 16:** the dative (*zum/zur*, *aus der Schweiz*);
+- **lesson 17:** *Das steht dir* as the dative of feeling, with *methinks* as its English
+  fossil;
+- **lesson 18:** *dürfen* and "mustn't".
+
+Adjective endings before a noun, promised in lesson 11 for A1.2, are not in 15–18. They
+belong in lesson 22 or 27, so that brief must pick them up.

@@ -1,0 +1,81 @@
+# Brief for lesson a1-17. What the lesson must teach, and must not teach yet.
+# Read with docs/LESSON_GUIDE.md.
+
+canDo: Say how you feel (cold, warm, tired, bored, ill or well) and ask how someone else is.
+
+scene:
+  place: The Striezelmarkt, Dresden's Christmas market, on a December evening
+  situation: >
+    Three friends (du) meet at the Christmas market. One is freezing, one is too warm in
+    a big coat, one is tired after work; they buy mulled wine, and a stallholder (Sie)
+    asks how they like Dresden. On the way home one of them phones a grandmother (Sie
+    then du) who isn't well.
+  characters:
+    - { name: Tomás, who: "from Bogotá, in his first German winter, late twenties", register: du }
+    - { name: Ella, who: "from Dresden, late twenties", register: du }
+    - { name: Kenji, who: "Ella's flatmate, from Kyoto, late twenties", register: du }
+    - { name: Frau Krause, who: "runs a stall selling Stollen, sixties", register: Sie }
+
+coreInsight: >
+  German doesn't say "I am cold". It says Mir ist kalt: "to me it is cold". The feeling
+  happens to you, so you are in the dative (lesson 16): mir, dir, ihm, ihr, uns, euch,
+  ihnen, Ihnen. "Ich bin kalt" means your personality is cold. English once talked this
+  way too: "methinks" is Old English me thyncþ, "it seems to me", with me in the
+  dative. And it explains lesson 11's chunks at last: Das steht dir and Wie gefällt
+  dir …? are "it suits to you", "how does it please to you". Wie geht es dir? (how does
+  it go to you?) is the same shape.
+
+notYet:
+  - reflexive verbs (Ich freue mich); feelings use the dative shape or sein + adjective
+  - the past (Perfekt; lesson 19)
+  - weil and dass
+  - comparison (kälter, am wärmsten)
+  - body aches (Mir tut … weh; lesson 18)
+  - du commands (lesson 23)
+
+introducesGrammar:
+  - dative-pronouns
+  - dative-verbs
+
+chunks:
+  - { de: "Wie geht es dir? / Wie geht es Ihnen?", literal: "How goes it to-you?", means: "How are you?" }
+  - { de: "Mir geht es gut.", literal: "To-me goes it well.", means: "I'm fine." }
+  - { de: "Gute Besserung!", literal: "Good improvement!", means: "Get well soon!" }
+  - { de: "Frohe Weihnachten!", literal: "Glad Christmases!", means: "Merry Christmas!" }
+
+newWordBudget: 26
+
+soundSpotlight: >
+  ü against u, in this lesson's words: müde (tired) and gut, kühl and du. Round your
+  lips for u, then say i through them: that is ü. Glühwein practises it.
+
+cultureNote: >
+  Christmas markets open around the end of November. Dresden's Striezelmarkt is one of
+  the oldest, first held in 1434, and named after the Striezel, the old word for the
+  Dresdner Stollen sold there. Glühwein comes in a mug you pay a deposit on (Pfand,
+  lesson 8): keep the mug or bring it back. Wie geht es Ihnen? is a real question in
+  German, not a greeting: ask it when you want to know, and expect an honest answer.
+
+traps:
+  - '"Mir ist kalt", not "Ich bin kalt" (that means you are a cold person).'
+  - '"Mir ist warm" is fine; "Ich bin warm" sounds odd, and in some contexts suggestive.'
+  - '"Wie geht es dir?" is a real question, not a hello. Don''t ask it in passing.'
+  - 'mir ist, dir ist: the verb is always ist, because es is the subject, even if not said.'
+  - 'Ihnen (polite) with a capital, ihnen (them) without.'
+
+selfCheckIdeas:
+  - say you're cold, then that your friend is cold (ihm, ihr)
+  - ask a friend, then an older stranger, how they are
+  - Mir ist kalt or Ich bin kalt
+  - why Das steht dir has dir
+  - which old English word has the same shape
+  - wish someone better
+
+yourTurn:
+  prompt: >
+    You meet a friend at a Christmas market. Say how you feel (two things), ask how they
+    are, and suggest something warm to drink.
+  modelNotes: >
+    Mir ist kalt, und ich bin müde. Wie geht es dir? … Gut! Wie wär's mit einem
+    Glühwein? Checklist: mir for feelings that happen to you; the verb ist; dir for a
+    friend and Ihnen for a stranger.

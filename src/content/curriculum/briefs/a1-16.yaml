@@ -1,0 +1,83 @@
+# Brief for lesson a1-16. What the lesson must teach, and must not teach yet.
+# Read with docs/LESSON_GUIDE.md.
+
+canDo: Buy a ticket, use buses and trains, and say how and where you travel.
+
+scene:
+  place: "Berlin, a U-Bahn station and then a train"
+  situation: >
+    A visitor and her Berlin friend (du) buy a ticket at a machine and argue about the
+    Deutschlandticket, then ride the U-Bahn and change to the S-Bahn. A ticket inspector
+    (Sie) checks their tickets. On the platform an announcement says the train is
+    late, and they talk about how they get to work, with the bus, the bike or the train.
+  characters:
+    - { name: Wanjiru, who: "visitor from Nairobi, mid-twenties", register: du }
+    - { name: Jonas, who: "her friend, from Berlin, mid-twenties", register: du }
+    - { name: Herr Okafor, who: "ticket inspector, forties", register: Sie }
+
+coreInsight: >
+  After mit, zu, von, aus, bei, nach and seit, German switches to a third set of
+  articles: dem, der, dem, and den (+n) for plurals. mit dem Bus, mit der U-Bahn, mit
+  dem Fahrrad. This is the dative, the "to / for / with" case, and English still has a
+  scrap of it: "him" and "whom" are old datives (lesson 11 met Old English him, "to
+  him"). Two promises kept: zum and zur from lesson 13 are just zu dem and zu der
+  squeezed together (zum Bahnhof, zur Haltestelle), and lesson 2's aus der Schweiz is
+  aus + the dative of die Schweiz. Teach the table once, with a memory aid: the der and das
+  columns end in -m, like English him (dem, einem).
+
+notYet:
+  - two-way prepositions (in, an, auf) with the dative for "where" (im Zug, am Bahnhof); "im" and "am" only inside chunks
+  - dative pronouns (mir, dir; lesson 17)
+  - verbs that take the dative (helfen, gefallen) as a rule
+  - the genitive
+  - the past (Perfekt; lesson 19)
+  - du commands (lesson 23); give advice as statements or with Sie
+
+introducesGrammar:
+  - dative-articles
+  - dative-prepositions
+
+chunks:
+  - { de: "Einmal nach … , bitte.", literal: "Once to … , please.", means: "A single to …, please." }
+  - { de: "Die Fahrkarten, bitte!", literal: "The tickets, please!", means: "Tickets, please!" }
+  - { de: "Der Zug hat Verspätung.", literal: "The train has lateness.", means: "The train is late." }
+  - { de: "Wo muss ich umsteigen?", literal: "Where must I over-climb?", means: "Where do I change?" }
+
+newWordBudget: 26
+
+soundSpotlight: >
+  Long and short a, in travel words: Bahn (long, the h stretches it), Fahrrad (long a,
+  then short a), Stadt (short). Getting the length right is how Bahn stays a train.
+
+cultureNote: >
+  The Deutschlandticket covers all local buses, trams, U-Bahn, S-Bahn and regional
+  trains in Germany for a monthly subscription, but not long-distance ICE or IC
+  trains. There are no ticket barriers: you buy, and in some cities stamp, your ticket
+  yourself, and inspectors check at random. Riding without a ticket (Schwarzfahren)
+  costs a penalty fare, usually 60 euros. Deutsche Bahn's long-distance trains are often
+  late, and "Der Zug hat Verspätung" is a sentence every visitor learns. Bikes have
+  their own lanes; don't walk in them.
+
+traps:
+  - 'mit always takes the dative: "mit dem Bus", never "mit den Bus" or "mit der Bus".'
+  - 'der words become dem, die words become der: "mit der U-Bahn" is the dative, not the nominative.'
+  - 'nach for cities and countries without an article (nach Berlin), zu for people and places (zum Bahnhof).'
+  - 'zu Fuß (on foot), not "mit den Füßen".'
+  - 'Plurals add -n in the dative where they can: mit den Kindern.'
+
+selfCheckIdeas:
+  - mit + der Bus, die Straßenbahn, das Fahrrad
+  - zum or zur for Bahnhof, Haltestelle, Rathaus
+  - nach or zu for Hamburg, the station, a friend
+  - buy a single ticket to Potsdam
+  - why it's "aus der Schweiz"
+  - which English word is an old dative
+
+yourTurn:
+  prompt: >
+    Tell a new colleague how you get to work: how (bus, train, bike, on foot), where you
+    change, and how long it takes.
+  modelNotes: >
+    Ich fahre mit dem Fahrrad zum Bahnhof. Dann fahre ich mit der S-Bahn nach Potsdam.
+    Ich steige einmal um. Es dauert vierzig Minuten. Checklist: mit + dem/der;
+    zum/zur; nach for cities.
