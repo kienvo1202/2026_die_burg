@@ -1,0 +1,90 @@
+# Brief for lesson a1-13. What the lesson must teach, and must not teach yet.
+# Read with docs/LESSON_GUIDE.md.
+
+canDo: Ask yes-or-no questions, ask the way, understand simple directions, and give them.
+
+scene:
+  place: The old town of Bremen
+  situation: >
+    Two tourists look for the statue of the Town Musicians (the Bremen tale after lesson
+    4). They ask an older local (Sie) whether it's far and which way; she gives
+    directions, as Germans do, with polite commands (Gehen Sie geradeaus). Then one of
+    them phones a friend who is meeting them (du): yes-or-no questions back and forth
+    until they find each other.
+  characters:
+    - { name: Ji-woo, who: "tourist from Seoul, late twenties", register: du }
+    - { name: Min-jun, who: "his partner, late twenties", register: du }
+    - { name: Frau Brinkmann, who: "a Bremer in her seventies, walking her dog", register: Sie }
+    - { name: Lea, who: "their friend from Bremen, on the phone", register: du }
+
+coreInsight: >
+  Put the verb first and you ask a yes-or-no question: Du kommst → Kommst du? Ist es
+  weit? Gibt es hier einen Bahnhof? This keeps six promises at once: every chunk the
+  course has used so far (Sprechen Sie Englisch?, Hast du Geschwister?, Gibt es …?, Ist
+  hier noch frei?, Hast du am … Zeit?, Geht das?) is this one rule. English did it too,
+  until a few centuries ago: the English of Shakespeare's time could ask "Know you the
+  way?" where we now say "Do you know the way?". English added "do"; German never did. Gibt es
+  is "gives it", German's "there is", and it takes the accusative (Gibt es hier einen
+  Bahnhof?). Second point: the polite command has the same shape. Gehen Sie geradeaus!
+  is Gehen Sie geradeaus? with a different voice: verb first, then Sie. That is how
+  directions are given to strangers.
+
+notYet:
+  - the dative as a rule; "Wie komme ich zum …? / zur …?" is a chunk (zum for der and das words, zur for die words)
+  - the du command (Geh!, Nimm!); give directions to a friend as statements (Du gehst geradeaus)
+  - ordinal numbers as a system; "die erste / zweite Straße" is a chunk
+  - prepositions of place (an der Ecke, bis zur Ampel), except inside a chunk
+  - indirect questions (Wissen Sie, wo …?)
+  - separable verbs (abbiegen); use gehen, nehmen, links, rechts
+  - doch as an answer to a negative question (at most a Deeper block)
+
+introducesGrammar:
+  - yes-no-questions
+  - es-gibt
+  - imperative-sie
+
+chunks:
+  - { de: "Wie komme ich zum … / zur …?", literal: "How come I to-the …?", means: "How do I get to …?", explainedIn: a1-16 }
+  - { de: "die erste Straße links", literal: "the first street left", means: "the first turning on the left" }
+  - { de: "zu Fuß", literal: "on foot", means: "on foot, walking" }
+  - { de: "Ich bin hier fremd.", literal: "I am here foreign.", means: "I'm not from around here." }
+
+newWordBudget: 26
+
+soundSpotlight: >
+  A question with the verb first goes up at the end (Ist es weit? ↗); a question with a
+  question word usually goes down (Wo ist der Bahnhof? ↘), and so does a command (Gehen
+  Sie geradeaus. ↘). The same words can be a question or a command; the voice decides.
+
+cultureNote: >
+  Germans give directions precisely, often with street names and landmarks, and will
+  say plainly if they don't know. Ich bin hier fremd is a common, polite way to say you
+  can't help. Bremen's Town Musicians statue stands by the town hall; many visitors hold
+  the donkey's front legs for luck. Ask a stranger with Entschuldigung and Sie.
+  Pedestrians wait at red lights even on empty streets, and cycle lanes are for bikes
+  only: step off one quickly.
+
+traps:
+  - 'In a yes-or-no question the verb comes first, and there is no "do": "Kommst du?", never "Tust du kommen?".'
+  - 'Gibt es takes the accusative: "Gibt es hier einen Bahnhof?" (der Bahnhof).'
+  - '"Gehen Sie links" is a polite command; "Gehen Sie links?" is a question. Only the voice and the mark differ.'
+  - 'links and rechts are left and right; geradeaus is straight on (not "straight out").'
+  - '"Ich bin hier fremd" means "I''m not from here", not that you feel strange.'
+
+selfCheckIdeas:
+  - turn "Du hast Zeit" into a question
+  - ask whether there is a supermarket nearby
+  - ask a stranger the way to the station
+  - understand "Gehen Sie geradeaus, dann die erste Straße links"
+  - question or command? (Gehen Sie links. / Gehen Sie links?)
+  - which old English question shows the same order
+  - say you're not from here
+
+yourTurn:
+  prompt: >
+    A tourist asks you the way to the station. Ask whether they're on foot, then give
+    two-step directions politely, and say whether it's far.
+  modelNotes: >
+    Zu Fuß? Gehen Sie geradeaus, dann die erste Straße links. Es ist nicht weit: zehn
+    Minuten. Checklist: Sie commands with the verb first; questions with the verb first
+    and a rising voice; gibt es with the accusative.

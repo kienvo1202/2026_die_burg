@@ -1,0 +1,83 @@
+# Brief for lesson a1-14. What the lesson must teach, and must not teach yet.
+# Read with docs/LESSON_GUIDE.md.
+#
+# A checkpoint (ADR 0002): a longer reading that uses everything in A1.1, with no new
+# grammar. For the first time the narration itself is German: short present-tense
+# sentences, each one hearable, with its English behind "Show the English". Reuse
+# Dialogue and Line for the narration unless a new component is clearly needed.
+
+canDo: Read a longer story in German, and tell someone about your own Saturday.
+
+scene:
+  place: Leipzig, one Saturday from breakfast to evening
+  situation: >
+    A story in five short chapters, each one a situation from A1.1: rolls from the
+    bakery and a shopping list (lessons 4, 8); a visit to a market stall for a scarf or
+    jacket (11); coffee with a friend and the question of what to do (6, 12); the boys'
+    choir in St Thomas's church at a set time (10); dinner, the bill and a plan for
+    Sunday made on the phone (9, 10, 12). Narration in German, dialogue in German, a
+    yes-or-no question in every chapter (13).
+  characters:
+    - { name: Hana, who: "from Osaka, studies music in Leipzig, early twenties", register: du }
+    - { name: Paul, who: "her friend, from Leipzig", register: du }
+    - { name: Herr Albrecht, who: "the baker, sixties", register: Sie }
+    - { name: Frau Wolf, who: "a market trader, fifties", register: Sie }
+
+coreInsight: >
+  No new grammar: the insight is how few rules carried all of A1.1, shown on sentences
+  from the story. Five rules, one line each, each linked to its lesson and its room on
+  the map: the verb's ending tells you who (2, 6); the verb stands second, and first in
+  a yes-or-no question (10, 13); a second verb waits at the end (12); the article
+  decides he, she or it (5), and only der words change for the thing you have or take
+  (den, einen, keinen, ihn: 8, 11); kein before nouns, nicht for the rest (8). Then
+  "what you can do now": the can-do lines of lessons 1–13, as a list the reader can
+  tick.
+
+notYet:
+  - all new grammar; anything outside the ledger after lesson 13, except this lesson's few new words
+  - the past (the story is told in the present, as German stories often are when spoken)
+  - separable verbs (aufstehen, einkaufen); write "Hana kauft Brötchen", not "Hana kauft ein"
+  - the dative, except inside known chunks (zum Mitnehmen, mit Karte, Wie komme ich zum …?)
+  - adjective endings before nouns
+
+introducesGrammar: []
+
+chunks:
+  - { de: "Na klar!", literal: "Well, clear!", means: "Of course! Sure!" }
+  - { de: "Viel Spaß!", literal: "Much fun!", means: "Have fun!" }
+  - { de: "Bis morgen!", literal: "Until tomorrow!", means: "See you tomorrow!" }
+
+newWordBudget: 12
+
+soundSpotlight: >
+  A recap rather than a new sound: one sentence from each chapter that gathers the
+  sounds of A1.1 (ei and ie, ch, z, sp and st, the r, final b d g), for the reader to
+  read aloud before listening.
+
+cultureNote: >
+  Leipzig is a city of music. Johann Sebastian Bach was cantor at St Thomas's church
+  (Thomaskirche) from 1723 to 1750 and is buried there; its boys' choir, the
+  Thomanerchor, still sings there most weekends. The peaceful Monday demonstrations of
+  1989, which helped bring down the Berlin Wall, began at St Nicholas's church
+  (Nikolaikirche). In Goethe's Faust, Mephisto takes Faust to Auerbachs Keller, a
+  restaurant you can still eat in. Saxony is where you will hear Sonnabend for Saturday
+  (lesson 10).
+
+traps:
+  - 'Reading tip, not a grammar trap: don''t translate every word. Read a chapter once for the story, then again with the sound on.'
+  - 'Stories in spoken German often use the present for the past; "Hana kauft Brötchen" can mean she bought them.'
+  - 'Sonnabend and Samstag are the same day.'
+
+selfCheckIdeas:
+  - two story questions per chapter (who, what, when), in English then in German
+  - one question per rule (why "Um drei singt der Chor", why "Ich nehme ihn")
+  - mixed recall across A1.1 (a price, a time, an order, a family word, a colour)
+
+yourTurn:
+  prompt: >
+    Tell a friend about your own Saturday, real or planned: five sentences, at least one
+    time, one thing you want or must do, and one thing you buy.
+  modelNotes: >
+    Am Samstag habe ich Zeit. Um neun kaufe ich Brötchen. Am Nachmittag will ich
+    wandern, aber ich muss arbeiten. Um sieben esse ich Knödel. Checklist: verb second after a time; second verb at the end;
+    einen for der words.
